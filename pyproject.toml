@@ -43,7 +43,7 @@ dev = [
   "pytest-xdist==3.9.0",
   "prek==0.6.2",
   "ruff==0.17.8",
-  "zensical==0.1.7",
+  "zensical==0.1.8",
 ]
 
 [tool.hatch.version]
